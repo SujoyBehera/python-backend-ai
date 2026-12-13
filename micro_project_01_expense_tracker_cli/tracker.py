@@ -25,6 +25,6 @@ class ExpenseTracker:
         total = 0
         for i in self.expenses:
             total += i.amount
-            return total
+        return total
 
     def get_category_breakdown(self)->dict[str,float]:
