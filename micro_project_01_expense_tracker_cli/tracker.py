@@ -19,6 +19,7 @@ class ExpenseTracker:
             clean_cat = "general"
         new_expense = Expense(title = clean_title, amount = float(amount),category = clean_cat )
         self.expenses.append(new_expense)
+        self.save_to_file()
         return new_expense
 
     def get_total(self)->float:
@@ -28,3 +29,14 @@ class ExpenseTracker:
         return total
 
     def get_category_breakdown(self)->dict[str,float]:
+        totals: dict[str,float] = {}
+        for e in self.expenses:
+            totals[e.category] = totals.get(e.category, 0) + e.amount
+        return totals
+
+    def save_to_file(self) -> None:
+        data = [e.to_dict()  for e in self.expenses ]
+        with open(self.filepath, "w") as f:
+            json.sump(data, f, indent = 2)
+
+            
