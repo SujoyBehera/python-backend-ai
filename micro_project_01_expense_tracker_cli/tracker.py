@@ -37,6 +37,17 @@ class ExpenseTracker:
     def save_to_file(self) -> None:
         data = [e.to_dict()  for e in self.expenses ]
         with open(self.filepath, "w") as f:
-            json.sump(data, f, indent = 2)
+            json.dump(data, f, indent = 2)
+
+    def load_from_filr(self)-> None:
+        try:
+            with open(self.filepath, "r") as f:
+                raw_list = json.load(f)
+                self.expenses = [
+                    Expense( d["title"], d["amount"], d["category"] )
+                    for d in raw_list
+                ]
+        except FileNotFoundError:
+            self.expeneses = []
 
             
