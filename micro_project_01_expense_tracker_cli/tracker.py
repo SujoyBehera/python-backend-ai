@@ -47,7 +47,7 @@ class ExpenseTracker:
                     Expense( d["title"], d["amount"], d["category"] )
                     for d in raw_list
                 ]
-        except FileNotFoundError:
+        except (FileNotFoundError, ValueError):
             self.expenses = []
 
             
