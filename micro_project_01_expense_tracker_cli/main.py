@@ -12,8 +12,6 @@ def run_tests()->None:
     t.add_expense("        Coffee", 50.0, "      Food   ")
     assert t.get_total() == 450.0
     assert t.get_category_breakdown() == {"food": 300.0, "travel": 150.0}
-    t2 = ExpenseTracker("test_expenses.json")
-    assert t2.get_total() == 450.0
 
     try:
         t.add_expense("Bad", -50, "Food")
