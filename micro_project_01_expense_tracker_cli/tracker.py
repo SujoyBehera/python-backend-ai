@@ -39,7 +39,7 @@ class ExpenseTracker:
         with open(self.filepath, "w") as f:
             json.dump(data, f, indent = 2)
 
-    def load_from_filr(self)-> None:
+    def load_from_file(self)-> None:
         try:
             with open(self.filepath, "r") as f:
                 raw_list = json.load(f)
@@ -48,6 +48,6 @@ class ExpenseTracker:
                     for d in raw_list
                 ]
         except FileNotFoundError:
-            self.expeneses = []
+            self.expenses = []
 
             
