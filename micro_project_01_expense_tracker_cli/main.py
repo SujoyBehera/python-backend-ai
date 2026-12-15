@@ -25,7 +25,7 @@ def run_cli() -> None:
     tracker = ExpenseTracker()
 
     while True:
-        print("\n=== 💰 EXPENSE TRACKER CLI ===")
+        print("\n==== 💰 EXPENSE TRACKER CLI ====")
         print("1. Add Expense | 2. View All | 3. Summary | 4. Exit")
         choice = input("Choose (1-4): ").strip()
 
