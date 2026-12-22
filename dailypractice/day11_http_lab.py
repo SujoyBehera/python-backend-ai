@@ -18,7 +18,7 @@ def inspect_github_http() -> None:
 
     resp401 = requests.get("https://api.github.com/user", timeout = 5)
     assert resp401.status_code == 401
-
+    print(repos[0]["language"])
     print("Day11 Https Lab done!")
 
 
@@ -26,3 +26,4 @@ def inspect_github_http() -> None:
 
 if __name__ == "__main__":
     inspect_github_http()
+   
