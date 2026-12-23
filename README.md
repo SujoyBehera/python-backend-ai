@@ -1,4 +1,4 @@
-# 🐍 python-backend-ai
+#  python-backend-ai
 
 > A structured, test-driven engineering progression from **Python 3.12 fundamentals, OOP & HTTP** to **production FastAPI backends, PostgreSQL databases, Zero-Trust Security, and Applied AI Systems (RAG, Evals & MCP)** — built in public, one commit per session.
 
@@ -6,11 +6,11 @@
 
 ---
 
-## 🎯 Architecture & Learning Philosophy
+##  Architecture & Learning Philosophy
 
 This repository follows a **2-Tier Project-Reinforced Architecture (v2.3)**:
-1. **🛠️ Practice Mini-Clones & Skill Drills (Every Module):** Focused multi-file builds inside this monorepo to cement core backend concepts, idempotency guards, and automated assertions.
-2. **🏆 Real-User Flagship System (Phases 2 → 4):** One production-grade non-clone application deployed live with `AGENTS.md`, `SECURITY.md`, `EVALS.md` (20+5 golden eval set), and a 4-question engineering `CASE_STUDY.md`.
+1. ** Practice Mini-Clones & Skill Drills (Every Module):** Focused multi-file builds inside this monorepo to cement core backend concepts, idempotency guards, and automated assertions.
+2. ** Real-User Flagship System (Phases 2 → 4):** One production-grade non-clone application deployed live with `AGENTS.md`, `SECURITY.md`, `EVALS.md` (20+5 golden eval set), and a 4-question engineering `CASE_STUDY.md`.
 
 ---
 
@@ -28,7 +28,7 @@ This repository follows a **2-Tier Project-Reinforced Architecture (v2.3)**:
 
 ---
 
-## 📁 Repository Structure
+##  Repository Structure
 
 ```text
 python-backend-ai/
@@ -57,14 +57,14 @@ python-backend-ai/
 
 ## ✅ Progression Log
 
-### 🟢 Phase 1: Python Foundations, Local Dev Tooling & HTTP
+###  Phase 1: Python Foundations, Local Dev Tooling & HTTP
 - [x] **Module 1.1 — Core Python, Debugging & JSON I/O (Days 1–5):**
   - Lists, list comprehensions, safe `.get()` lookups, frequency counters, string normalization, `set` deduplication ($O(1)$ lookups), mutability & `.copy()`, traceback debugging, `try/except`, `assert`, and JSON file I/O.
-  - 🏆 **Exam 1 Passed:** `9.5 / 10`
+  -  **Exam 1 Passed:** `9.5 / 10`
 - [x] **Module 1.2 — Local Environment, Git, Type Hints & OOP (Days 6–10.1):**
   - Local Python 3.12 & `.venv`, Git branching/rebasing, type hints, multi-file modules (`if __name__ == "__main__"`), OOP classes (`__init__`, `self`), inheritance (`super()`), `@dataclass`, and idempotency guards.
-  - 🛠️ **Skill Drill 1 Completed:** *Personal Finance & Expense Tracker CLI* (`micro_project_01_expense_tracker_cli/`)
-  - 🏆 **Exam 2 Passed:** `10.0 / 10`
+  -  **Skill Drill 1 Completed:** *Personal Finance & Expense Tracker CLI* (`micro_project_01_expense_tracker_cli/`)
+  -  **Exam 2 Passed:** `10.0 / 10`
 - [ ] **Module 1.3 — HTTP, Resilient APIs, Web Scraping & `pytest` (Days 11–16 — In Progress):**
   - [x] **Day 11:** HTTP request/response anatomy, methods, headers, query params, status codes (`200`, `401`, `403`, `404`, `429`, `500`), and live GitHub API inspection with `requests`.
   - [ ] **Days 12–16:** Network error handling, exponential backoff retries & pagination, Multi-Page Web Scraper (`BeautifulSoup4`), `.env` secrets, `pytest` idempotency tests, and Milestone 1 CLI Data Pipeline.
